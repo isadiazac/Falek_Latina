@@ -78,7 +78,6 @@ A continuación se describe brevemente el alcance de cada entrega del proyecto:
 
 ## 🛠️ Tecnologías Utilizadas
 
-> *Actualiza esta sección según las herramientas que hayas utilizado en el proyecto.*
 
 Algunas tecnologías que pueden estar presentes en las entregas:
 
