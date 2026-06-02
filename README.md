@@ -118,7 +118,7 @@ Dentro de cada carpeta encontrarás los archivos, documentos y/o código corresp
 | Isa Díaz            | [@isadiazac](https://github.com/isadiazac)       |
 | Sebastian sanchez            | [@sebas3261](https://github.com/sebas3261)       |
 
-> *Si hay más integrantes en el equipo, agrega sus nombres y perfiles aquí.*
+
 
 ---
 
